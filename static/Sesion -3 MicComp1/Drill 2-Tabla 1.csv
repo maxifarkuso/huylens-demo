@@ -1,0 +1,31 @@
+start date/time;categoria;etiquetas;notas;match cycle;last match label;next match label;last match;próximo partido;tipo;atleta;inicial;rol;duración (mm:ss);distance (m);distance/speed Z2 (m);distance/speed Z3 (m);bursts;met power events;MPE rec avg time (s);distance/speed Z4 (m);max speed (km/h);acc events
+2026-02-04 09:32:16;EXERCISE;4-2/MD-3/Tactico + futbol;;;-;-;;;D;ANDUEZA FEDERICO;FALSO;sin asignar;56:24;4120,6;558,8;110,1;6;55;39,6;12,6;27,84;8
+2026-02-04 09:32:16;EXERCISE;4-2/MD-3/Tactico + futbol;;;-;-;;;D;CARDOZO SEBASTIAN;FALSO;sin asignar;57:38;4338,1;471,6;163,8;14;57;52,6;33,4;29,99;14
+2026-02-04 09:32:16;EXERCISE;4-2/MD-3/Tactico + futbol;;;-;-;;;D;CARROZO HERNAN;FALSO;sin asignar;42:29;4036,7;484,5;120;7;45;48,8;7,5;26,6;7
+2026-02-04 09:32:16;EXERCISE;4-2/MD-3/Tactico + futbol;;;-;-;;;D;CODAGNONE AGUSTIN;FALSO;sin asignar;57:38;4841;2193,1;367,2;6;59;31,4;0;24,55;11
+2026-02-04 09:32:16;EXERCISE;4-2/MD-3/Tactico + futbol;;;-;-;;;D;COPPELOTI MATEO;FALSO;sin asignar;57:38;4971;822,6;113,5;3;55;52,8;0;24,09;4
+2026-02-04 09:32:16;EXERCISE;4-2/MD-3/Tactico + futbol;;;-;-;;;D;COUGO AYRTON;FALSO;sin asignar;57:38;4330,1;521,1;214,7;14;59;50,1;59,9;30,14;14
+2026-02-04 09:32:16;EXERCISE;4-2/MD-3/Tactico + futbol;;;-;-;;;D;DELEON FACUNDO;FALSO;sin asignar;55:31;4252,6;589;330,3;18;57;37,5;140,1;33,78;21
+2026-02-04 09:32:16;EXERCISE;4-2/MD-3/Tactico + futbol;;;-;-;;;D;FERNANDEZ FABRICIO;FALSO;sin asignar;57:38;5481,1;1017,9;224,8;10;79;35,2;46,2;27,13;14
+2026-02-04 09:32:16;EXERCISE;4-2/MD-3/Tactico + futbol;;;-;-;;;D;FERNANDEZ NICOLAS;FALSO;sin asignar;57:38;5909,1;977,4;397,6;20;86;31,9;113,3;30,62;16
+2026-02-04 09:32:16;EXERCISE;4-2/MD-3/Tactico + futbol;;;-;-;;;D;GARCIA FEDE;FALSO;sin asignar;57:38;4950,5;636,2;284,8;10;63;45;76,8;28,41;10
+2026-02-04 09:32:16;EXERCISE;4-2/MD-3/Tactico + futbol;;;-;-;;;D;KIDD FACUNDO;FALSO;sin asignar;57:38;4620,9;621,5;228,3;16;59;49,2;79,3;28,91;18
+2026-02-04 09:32:16;EXERCISE;4-2/MD-3/Tactico + futbol;;;-;-;;;D;LEMMO IGNACIO;FALSO;sin asignar;57:38;5224,3;605,6;289,9;9;65;45,2;78,1;29,69;10
+2026-02-04 09:32:16;EXERCISE;4-2/MD-3/Tactico + futbol;;;-;-;;;D;LOPEZ NAHUEL;FALSO;sin asignar;57:36;5150,4;870,7;159,4;13;71;39,1;80,6;28,32;15
+2026-02-04 09:32:16;EXERCISE;4-2/MD-3/Tactico + futbol;;;-;-;;;D;PAOLINI MARCOS;FALSO;sin asignar;57:36;5076,7;645,3;274,3;13;62;47,1;58,4;27,79;9
+2026-02-04 09:32:16;EXERCISE;4-2/MD-3/Tactico + futbol;;;-;-;;;D;PAZ AGUSTIN;FALSO;sin asignar;57:38;3909,9;1356,6;83,8;6;43;66,5;27,5;28,96;6
+2026-02-04 09:32:16;EXERCISE;4-2/MD-3/Tactico + futbol;;;-;-;;;D;PINEYRO AGUSTIN;FALSO;sin asignar;57:38;5338,1;742,4;241;12;72;39,4;44,5;30,63;10
+2026-02-04 09:32:16;EXERCISE;4-2/MD-3/Tactico + futbol;;;-;-;;;D;RIVERO JUANSE;FALSO;sin asignar;57:38;2777,4;250,5;69,9;7;47;48,5;22,3;27,02;8
+2026-02-04 09:32:16;EXERCISE;4-2/MD-3/Tactico + futbol;;;-;-;;;D;SANCHE DIEGO;FALSO;sin asignar;57:38;5499,7;626,4;337,9;9;60;47,7;79,8;31,54;9
+2026-02-04 09:32:16;EXERCISE;4-2/MD-3/Tactico + futbol;;;-;-;;;D;SILVA GONZALO;FALSO;sin asignar;57:38;6088,3;1190;272,4;11;90;29,7;41;28,12;14
+2026-02-04 09:32:16;EXERCISE;4-2/MD-3/Tactico + futbol;;;-;-;;;D;SOLLEIRO JOAQUIN;FALSO;sin asignar;56:11;5326,3;699,6;281,6;15;71;38,4;76,3;31,45;12
+2026-02-04 09:32:16;EXERCISE;4-2/MD-3/Tactico + futbol;;;-;-;;;D;TRASANTE GIAN;FALSO;sin asignar;56:42;3725,5;409,3;195,7;9;48;54,8;54,1;29,36;7
+2026-02-04 09:32:16;EXERCISE;4-2/MD-3/Tactico + futbol;;;-;-;;;D;VIERA SANTIAGO;FALSO;sin asignar;57:34;3931,1;1945,4;178,6;3;44;45;23,3;26,97;3
+2026-02-04 09:32:16;EXERCISE;4-2/MD-3/Tactico + futbol;;;-;-;;;D;sin asignar;;;56:51;4732,5;834,2;225,7;10,5;61,4;44,3;52,9;28,74;10,9
+2026-02-04 09:32:16;EXERCISE;4-2/MD-3/Tactico + futbol;;;-;-;;;D;Team;;;56:51;4732,5;834,2;225,7;10,5;61,4;44,3;52,9;28,74;10,9
+;;;;;;;;;;;;;;;;;;;;;;
+Zones legend;;;;;;;;;;;;;;;;;;;;;;
+acc ev;2,5;0,5;;;;;;;;;;;;;;;;;;;;
+dist/sp Z2;14.4;19.8;;;;;;;;;;;;;;;;;;;;
+dist/sp Z3;19.8;25.2;;;;;;;;;;;;;;;;;;;;
+dist/sp Z4;25.2;36.0;;;;;;;;;;;;;;;;;;;;

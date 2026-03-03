@@ -1,0 +1,22 @@
+start date/time;categoria;etiquetas;notas;match cycle;last match label;next match label;last match;próximo partido;tipo;atleta;inicial;rol;duración (mm:ss);distance (m);distance/speed Z2 (m);distance/speed Z3 (m);bursts;met power events;MPE rec avg time (s);distance/speed Z4 (m);max speed (km/h);acc events
+2026-02-07 18:05:03;OFFICIAL MATCH;2do Tiempo/VS CENTRAL ESPAÑOL;;;-;-;;;D;CARDOZO SEBASTIAN;FALSO;sin asignar;49:04;3664,6;274,2;234,5;11;45;56,4;60,7;30,04;7
+2026-02-07 18:05:03;OFFICIAL MATCH;2do Tiempo/VS CENTRAL ESPAÑOL;;;-;-;;;D;COLOMBINO ADRIAN;FALSO;sin asignar;19:09;1811,3;267;110,8;1;28;27,2;0;24,35;3
+2026-02-07 18:05:03;OFFICIAL MATCH;2do Tiempo/VS CENTRAL ESPAÑOL;;;-;-;;;D;COPPELOTI MATEO;FALSO;sin asignar;31:12;3292,2;614,8;111,1;4;58;25,4;0;24,33;6
+2026-02-07 18:05:03;OFFICIAL MATCH;2do Tiempo/VS CENTRAL ESPAÑOL;;;-;-;;;D;COUGO AYRTON;FALSO;sin asignar;49:04;4261,5;506,2;194,5;9;48;52,6;85,6;30,23;13
+2026-02-07 18:05:03;OFFICIAL MATCH;2do Tiempo/VS CENTRAL ESPAÑOL;;;-;-;;;D;DELEON FACUNDO;FALSO;sin asignar;21:39;1992;381,2;205,7;9;30;24,9;55;31,19;5
+2026-02-07 18:05:03;OFFICIAL MATCH;2do Tiempo/VS CENTRAL ESPAÑOL;;;-;-;;;D;FERNANDEZ NICOLAS;FALSO;sin asignar;49:02;4957,2;742,2;265,2;11;63;37,2;85,7;28,51;10
+2026-02-07 18:05:03;OFFICIAL MATCH;2do Tiempo/VS CENTRAL ESPAÑOL;;;-;-;;;D;LEMMO IGNACIO;FALSO;sin asignar;32:02;3059,9;576,3;228,2;1;34;43,7;0;24,99;3
+2026-02-07 18:05:03;OFFICIAL MATCH;2do Tiempo/VS CENTRAL ESPAÑOL;;;-;-;;;D;MARTIN MAURO;FALSO;sin asignar;20:36;2735,1;687,8;293,3;5;48;17,3;31,2;27,85;7
+2026-02-07 18:05:03;OFFICIAL MATCH;2do Tiempo/VS CENTRAL ESPAÑOL;;;-;-;;;D;PAOLINI MARCOS;FALSO;sin asignar;21:36;2515,6;389,1;224,8;8;38;25;122,4;28,29;9
+2026-02-07 18:05:03;OFFICIAL MATCH;2do Tiempo/VS CENTRAL ESPAÑOL;;;-;-;;;D;PINEYRO AGUSTIN;FALSO;sin asignar;26:16;2518,4;434,4;146,7;7;29;38,1;71,5;29,85;7
+2026-02-07 18:05:03;OFFICIAL MATCH;2do Tiempo/VS CENTRAL ESPAÑOL;;;-;-;;;D;SANCHE DIEGO;FALSO;sin asignar;31:29;2816,1;301;115,9;6;35;45,3;24,8;27,55;10
+2026-02-07 18:05:03;OFFICIAL MATCH;2do Tiempo/VS CENTRAL ESPAÑOL;;;-;-;;;D;SOLLEIRO JOAQUIN;FALSO;sin asignar;31:48;3703,5;738,7;370;10;54;25,8;76,2;31,78;12
+2026-02-07 18:05:03;OFFICIAL MATCH;2do Tiempo/VS CENTRAL ESPAÑOL;;;-;-;;;D;TRASANTE GIAN;FALSO;sin asignar;35:11;2546,7;470,3;191;7;40;38,5;0;25,02;9
+2026-02-07 18:05:03;OFFICIAL MATCH;2do Tiempo/VS CENTRAL ESPAÑOL;;;-;-;;;D;sin asignar;;;35:35;3308,5;500,3;211,2;7,4;44,3;38,1;50,1;28,18;8,3
+2026-02-07 18:05:03;OFFICIAL MATCH;2do Tiempo/VS CENTRAL ESPAÑOL;;;-;-;;;D;Team;;;35:35;3308,5;500,3;211,2;7,4;44,3;38,1;50,1;28,18;8,3
+;;;;;;;;;;;;;;;;;;;;;;
+Zones legend;;;;;;;;;;;;;;;;;;;;;;
+acc ev;2,5;0,5;;;;;;;;;;;;;;;;;;;;
+dist/sp Z2;14.4;19.8;;;;;;;;;;;;;;;;;;;;
+dist/sp Z3;19.8;25.2;;;;;;;;;;;;;;;;;;;;
+dist/sp Z4;25.2;36.0;;;;;;;;;;;;;;;;;;;;
