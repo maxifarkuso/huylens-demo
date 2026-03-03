@@ -58,7 +58,133 @@ st.title("⚽ Huylens — Stress Score v0.2")
 st.caption("Sistema de Analisis de Carga y Estres Fisiologico | Club Atletico Progreso")
 
 # --- Navigation ---
-tab1, tab2 = st.tabs(["📋 Vista Plantel", "🏃 Jugador Individual"])
+tab0, tab1, tab2 = st.tabs(["🏠 Inicio", "📋 Vista Plantel", "🏃 Jugador Individual"])
+
+# ============================================================
+# TAB 0: LANDING
+# ============================================================
+with tab0:
+    st.markdown("")
+
+    # --- Hero ---
+    col_hero1, col_hero2 = st.columns([3, 2])
+    with col_hero1:
+        st.markdown(
+            """
+            ### Datos GPS + RPE → Semaforo inteligente
+
+            Huylens toma los datos que el club **ya recolecta** en cada sesion
+            (GPS + percepcion del jugador) y los convierte automaticamente en un
+            **indice de estres por jugador (0-100)** con alertas explicables.
+
+            > *El profe ve un semaforo. No una planilla.*
+            """
+        )
+    with col_hero2:
+        st.markdown(
+            """
+            <div style="background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+                        border-radius: 16px; padding: 28px 24px; text-align: center;">
+                <div style="font-size: 48px; margin-bottom: 8px;">📡 + 💬</div>
+                <div style="font-size: 18px; color: #8892b0; margin-bottom: 16px;">GPS &nbsp;&nbsp;&nbsp; RPE</div>
+                <div style="font-size: 28px; margin-bottom: 8px;">⬇</div>
+                <div style="font-size: 48px; margin-bottom: 8px;">🧠</div>
+                <div style="font-size: 18px; color: #8892b0; margin-bottom: 16px;">Stress Score</div>
+                <div style="font-size: 28px; margin-bottom: 8px;">⬇</div>
+                <div style="font-size: 40px;">🟢 🟡 🔴</div>
+                <div style="font-size: 14px; color: #8892b0; margin-top: 8px;">Semaforo por jugador</div>
+            </div>
+            """,
+            unsafe_allow_html=True,
+        )
+
+    st.divider()
+
+    # --- Datos utilizados ---
+    st.subheader("Datos utilizados en este prototipo")
+
+    n_jugadores = scored_df["jugador"].nunique()
+    n_sesiones = scored_df["fecha"].nunique()
+    n_matches = scored_df[scored_df["tipo_sesion"] == "match"]["fecha"].nunique()
+    n_trainings = scored_df[scored_df["tipo_sesion"] == "training"]["fecha"].nunique()
+    fecha_min = scored_df["fecha"].min()
+    fecha_max = scored_df["fecha"].max()
+
+    c1, c2, c3, c4 = st.columns(4)
+    c1.metric("Jugadores", n_jugadores)
+    c2.metric("Sesiones", n_sesiones)
+    c3.metric("Entrenamientos", n_trainings)
+    c4.metric("Partidos", n_matches)
+
+    st.caption(f"Periodo: {fecha_min} → {fecha_max} | Fuente GPS: GPExe (20 Hz) | Fuente RPE: Borg CR10 (0-10)")
+
+    st.divider()
+
+    # --- Que mide el Stress Score ---
+    st.subheader("Que mide el Stress Score")
+
+    col_s1, col_s2 = st.columns(2)
+
+    with col_s1:
+        st.markdown(
+            """
+            <div style="background: #0e1117; border: 1px solid #262730; border-radius: 12px; padding: 20px;">
+                <div style="font-size: 16px; font-weight: bold; margin-bottom: 12px;">📡 Carga Externa (GPS) — 80%</div>
+                <div style="color: #8892b0; font-size: 14px; line-height: 1.8;">
+                    ▸ Ratio agudo/cronico (ACWR) — 35%<br>
+                    ▸ Incremento semanal — 20%<br>
+                    ▸ Densidad explosiva (sprints + acel) — 15%<br>
+                    ▸ Densidad metabolica — 10%
+                </div>
+            </div>
+            """,
+            unsafe_allow_html=True,
+        )
+
+    with col_s2:
+        st.markdown(
+            """
+            <div style="background: #0e1117; border: 1px solid #262730; border-radius: 12px; padding: 20px;">
+                <div style="font-size: 16px; font-weight: bold; margin-bottom: 12px;">💬 Carga Interna (RPE) — 20%</div>
+                <div style="color: #8892b0; font-size: 14px; line-height: 1.8;">
+                    ▸ Percepcion subjetiva del esfuerzo<br>
+                    ▸ Escala Borg CR10 (0-10)<br>
+                    ▸ Captura fatiga que el GPS no ve<br>
+                    ▸ Alerta de disonancia GPS ↔ RPE
+                </div>
+            </div>
+            """,
+            unsafe_allow_html=True,
+        )
+
+    st.markdown("")
+
+    # --- Semaforo explicacion ---
+    st.markdown(
+        """
+        <div style="display: flex; gap: 16px; justify-content: center; margin: 16px 0;">
+            <div style="background: #0e1117; border-left: 4px solid #2ecc71; border-radius: 8px; padding: 14px 20px; flex: 1; text-align: center;">
+                <div style="font-size: 28px;">🟢</div>
+                <div style="font-weight: bold;">0 — 39</div>
+                <div style="color: #8892b0; font-size: 13px;">Carga normal</div>
+            </div>
+            <div style="background: #0e1117; border-left: 4px solid #f39c12; border-radius: 8px; padding: 14px 20px; flex: 1; text-align: center;">
+                <div style="font-size: 28px;">🟡</div>
+                <div style="font-weight: bold;">40 — 69</div>
+                <div style="color: #8892b0; font-size: 13px;">Atencion</div>
+            </div>
+            <div style="background: #0e1117; border-left: 4px solid #e74c3c; border-radius: 8px; padding: 14px 20px; flex: 1; text-align: center;">
+                <div style="font-size: 28px;">🔴</div>
+                <div style="font-weight: bold;">70 — 100</div>
+                <div style="color: #8892b0; font-size: 13px;">Sobrecarga</div>
+            </div>
+        </div>
+        """,
+        unsafe_allow_html=True,
+    )
+
+    st.markdown("")
+    st.info("👈 Navega a **Vista Plantel** para ver el semaforo completo, o a **Jugador Individual** para explorar en detalle.")
 
 # ============================================================
 # TAB 1: PLANTEL COMPLETO
